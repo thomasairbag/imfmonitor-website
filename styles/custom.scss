@@ -103,7 +103,7 @@ section:target::before {
   font-weight: 400;
 }
 
-// Visible marker for text still to be written. None may remain at launch.
+// Visible marker for text still to be written. None may be published.
 .draft-note {
   margin: 1rem 0;
   padding: 0.75rem 1rem;
@@ -165,7 +165,7 @@ a.uri {
   white-space: normal;
 }
 
-// Dataset cards (Home, related datasets, Other Data)
+// Dataset cards (Home and related datasets)
 
 .dataset-grid {
   display: grid;

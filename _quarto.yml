@@ -2,7 +2,8 @@ project:
   type: website
   # GitHub Pages serves this folder.
   output-dir: docs
-  # Render only .qmd pages, so CLAUDE.md and CHANGELOG.md are never published.
+  # Render only .qmd pages, so README.md, CLAUDE.md, and CHANGELOG.md are
+  # never published.
   render:
     - "**/*.qmd"
   resources:
@@ -10,8 +11,7 @@ project:
     - ".nojekyll"
     # Tells GitHub Pages the site's domain, imfmonitor.org (plan Stage 8).
     - "CNAME"
-    # Dataset downloads. The old /wp-content/ codebook path is not kept
-    # (Thomas, 22 October 2026; plan decision 14).
+    # Dataset downloads.
     - "files/**"
     # Self-hosted fonts and their licences, referenced from styles/fonts.css.
     # The leading slash keeps R/fonts (TTF files for drawing figures) out of
@@ -31,9 +31,8 @@ website:
   # consent banner, privacy page, or opt-out (Thomas, 26 October 2026; plan
   # decision 77).
   google-analytics: "G-3EFVFHWD59"
-  # The live address since cutover (plan Stage 8, decision 66); the staging
-  # address was https://thomasairbag.github.io/imfmonitor-website/. The 404
-  # page needs it for links that work at any depth.
+  # The 404 page needs the address for links that work at any depth (plan
+  # decision 66).
   site-url: "https://imfmonitor.org/"
   # Bar mark wordmark and tab icon (plan decision 21). R/make-favicon.R draws
   # the icon.
@@ -91,8 +90,6 @@ format:
     template-partials:
       - _includes/metadata.html
     include-in-header:
-      # The staging site's noindex tag came off at cutover, with Thomas's
-      # approval (plan Stage 8).
       # Stops phones turning text such as "1995–2015; 142" into phone-number,
       # date, or address links (seen on an iPhone, 26 October 2026; plan
       # decision 64). The site's own links are unaffected.

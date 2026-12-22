@@ -21,6 +21,11 @@ print(count(meetings, disc_topic))
 totals <- count(meetings, disc_year)
 message("Fewest: ", paste(totals$disc_year[which.min(totals$n)], min(totals$n)),
         "; most: ", paste(totals$disc_year[which.max(totals$n)], max(totals$n)))
+print(as.data.frame(totals), row.names = FALSE)
+per_topic <- table(meetings$disc_year, meetings$disc_topic)
+message("Years with more lending program than Article IV discussions: ",
+        sum(per_topic[, "Lending program"] > per_topic[, "Article IV"]),
+        " of ", nrow(per_topic))
 stopifnot(setequal(unique(meetings$disc_topic), topics))
 
 plot_meetings <- function(narrow) {

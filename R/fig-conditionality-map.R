@@ -55,6 +55,21 @@ message("Not on the map: ", paste0(unmapped$cname, " (", unmapped$conditions, ")
 message("Countries per class (mapped):")
 print(table(world$class[!duplicated(world$ccode)]))
 
+# The alt text's ranking of regions and its countries above 1,000.
+mapped <- st_drop_geometry(world) |>
+  distinct(ccode, .keep_all = TRUE) |>
+  filter(conditions > 0)
+message("Conditions per World Bank region:")
+print(as.data.frame(count(mapped, REGION_WB, wt = conditions, sort = TRUE)),
+      row.names = FALSE)
+message("Countries with more than 1,000 conditions:")
+mapped |>
+  filter(conditions > 1000) |>
+  arrange(desc(conditions)) |>
+  select(cname, SUBREGION, conditions) |>
+  as.data.frame() |>
+  print(row.names = FALSE)
+
 # Equal Earth keeps countries' areas in proportion.
 st_agr(world) <- "constant"
 world <- suppressMessages(st_break_antimeridian(world, lon_0 = 0)) |>

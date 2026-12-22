@@ -20,11 +20,11 @@ by_year <- panel |>
   summarise(states = n(), across(all_of(names(series_labels)), \(x) sum(x, na.rm = TRUE)))
 
 message("Years ", min(by_year$year), "–", max(by_year$year))
-print(as.data.frame(filter(by_year, year %in% c(1952, 1970, 1986, 1990, 1995, 2000,
-                                                 2005, 2010, 2015, 2020, 2025))),
-      row.names = FALSE)
+print(as.data.frame(by_year), row.names = FALSE)
 message("Peak (all): ", paste(by_year$year[which.max(by_year$IMFnn)], max(by_year$IMFnn)))
 message("First concessional year: ", min(by_year$year[by_year$conIMFnn > 0]))
+message("More concessional than non-concessional: ",
+        paste(by_year$year[by_year$conIMFnn > by_year$nonIMFnn], collapse = ", "))
 
 # A state can have a concessional and a non-concessional program in the same
 # year, so the two can add up to more than all programs: lines, not stacks.

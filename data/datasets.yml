@@ -25,14 +25,16 @@
 #             dataset with no version or files shows "Not yet released" as
 #             its version and under Downloads and Version history.
 #   citation  recommended citation, in Markdown (italics with *...*), worded
-#             exactly as the dataset's codebook gives it
+#             exactly as the dataset's codebook gives it; for a replication
+#             package, the publication's
 #   files     list of downloads; each has label, href (path under files/ or a
 #             DOI URL), kind (codebook | data | code | archive), format, size,
 #             version (its release date), and optionally description (one
-#             line on what the file holds, shown under its name). Downloads lists the current
-#             release, codebooks first; files of kind archive appear under
-#             Version history instead, grouped by version. Current files keep
-#             their plain names (IMFMonitor_...). A superseded release's files
+#             or two lines on what the file holds, shown under its name; none
+#             for an archive file). Downloads lists the current release,
+#             codebooks first; files of kind archive appear under Version
+#             history instead, grouped by version. Current files keep their
+#             plain names (IMFMonitor_...). A superseded release's files
 #             take the prefix vYYYY-MM_ from its release date, e.g.
 #             v2017-09_IMFMonitor_Conditionality_Raw.xlsx for September 2017;
 #             the render warns if an archive label or href breaks this. Leave
@@ -146,7 +148,7 @@ datasets:
         former: "v1.0"
         note: "First release, covering 1980–2014 for 216 countries and territories, with 58,406 conditions in the main dataset. Its codebook asks users to cite Kentikelenis, Stubbs, and King (2016)."
     sources:
-      - "Files, October 2026: the release Thomas Stubbs approved on 20 October 2026 (archived in his Dropbox, IMFMonitor/TO_SORT). The codebook is the March 2026 codebook less its program participation content, with a version line (29 pages, 585,768 bytes). The main dataset was rebuilt in Stata 17 by the new do-file and matches the July 2023 main dataset exactly. The raw and reviews datasets are the March 2026 files, unchanged. Sizes are the files' byte counts."
+      - "Files, October 2026: the release Thomas Stubbs approved on 20 October 2026 (archived in his Dropbox, IMFMonitor/Conditionality). The codebook is the March 2026 codebook less its program participation content, with a version line (29 pages, 585,768 bytes). The main dataset was rebuilt in Stata 17 by the new do-file and matches the July 2023 main dataset exactly. The raw and reviews datasets are the March 2026 files, unchanged. Sizes are the files' byte counts."
       - "Files, March 2026 and September 2017: the public download on imfmonitor.org (the Wix file share, backed up 15 October 2026; byte-identical to the project's v2.1 and v1.0 folders). The March 2026 codebook PDF was exported with Word from IMFMonitor_Conditionality_Codebook.docx (32 pages, 600,691 bytes)."
       - "coverage: IMFMonitor_Conditionality_Main.dta (years 1980–2019; 220 country codes, 8,800 country-years) and IMFMonitor_Conditionality_Raw.xlsx (conditions for 134 country codes); codebook title 'IMF Conditionality Dataset, 1980-2019'."
       - "version: Thomas Stubbs, 20 October 2026 (versions are release dates; a new release without the program indicators, dated October 2026, the month its files were made). The codebook and do-file read 'Version: October 2026'. The raw and reviews files' notes sheets still read 'Version: June 2020'."
@@ -311,9 +313,9 @@ datasets:
       - "citation: the working paper's title page (Iasmin Goes and Thomas Stubbs, dated 21 October 2026). Thomas Stubbs, 21 October 2026: cite the working paper until the dataset is released. The codebook gives no citation. This replaces the citation on the Wix page (Goes and Stubbs, 2026, 'Legitimacy by expertise … 1964-1990', working paper), an earlier title."
       - "tagline: the draft codebook's variable list for the raw dataset (country and IMF department for each record) and the totals by department checked on 21 October 2026, which cover missions and resident advisor assignments alike. Thomas Stubbs approved the wording on 22 October 2026."
 
-  # Other Data (plan Section 3): short entries on one page, newest
-  # publication first after the reviews dataset. Replication packages link
-  # to their Harvard Dataverse DOIs (CLAUDE.md); their citation is the
+  # Other Data (plan Section 3): short entries on one page, the reviews and
+  # liquidity datasets first, then replication packages, newest publication
+  # first. Packages link to their Harvard Dataverse DOIs; their citation is the
   # publication's (Thomas Stubbs, 21 October 2026), in the style of the
   # Conditionality page's publications list, checked against Crossref.
 

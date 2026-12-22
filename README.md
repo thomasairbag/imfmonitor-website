@@ -16,7 +16,7 @@ To use the data, start from the dataset's page on the site, which has its files,
 
 ## Preview and render
 
-Rendering needs Quarto, which comes with RStudio; the site is built with Quarto 1.9. The figure scripts need R (4.3) and the packages dplyr, ggplot2, haven, ragg, readxl, scales, sf, systemfonts, and tidyr; `R/make-favicon.R`, which draws the browser-tab icon, also needs png.
+Rendering needs Quarto, which comes with RStudio; the site is built with Quarto 1.9. The figure scripts need R (4.3) and the packages dplyr, ggplot2, haven, ragg, readxl, scales, sf, systemfonts, and tidyr; `R/make-favicon.R`, which draws the browser-tab icon, also needs png. The local server in step 6 below needs httpuv, and `dataverse/dv-api.R` needs curl, httr2, and jsonlite.
 
 - **RStudio:** open `imfmonitor-website.Rproj`, then Build → Render Website. This renders every page into `docs/` and opens a preview.
 - **Terminal**, in the project folder: `quarto render` builds the whole site; `quarto preview` serves it and re-renders each page as you save it.
