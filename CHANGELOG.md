@@ -4,6 +4,7 @@ One entry per site or data release, newest first.
 
 ## Unreleased
 
+- Harvard Dataverse: the Programs (doi:10.7910/DVN/V4V1BA) and Liquidity (doi:10.7910/DVN/WXR8GS) records now carry CC BY 4.0 in place of CC0 1.0, matching the site's reuse sentence. Dataverse numbers them 2.1 and 1.1; their files and the datasets' versions are unchanged. A typo in the Programs record's notes is corrected.
 - Other Data: a new dataset, IMF liquidity (November 2026), measuring the IMF's usable resources against its liquid liabilities in each financial year from 1947 to 2024. The workbook and a PDF codebook download from the page; the dataset is also on Harvard Dataverse (doi:10.7910/DVN/WXR8GS). Home's "More data" line names it.
 - Programs, October 2026 release: the raw and panel workbooks, the codebook, and the two R scripts are replaced with revised files of the same version. The data are unchanged. Each workbook now opens with a Notes sheet, its data are on a sheet named Data (formerly Arrangements and Country_Year), and the run records and diagnostic tables, which the scripts now write to separate workbooks, are no longer published. The version history says so.
 
