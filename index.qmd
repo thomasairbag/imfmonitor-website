@@ -1,11 +1,13 @@
 ---
-title: "IMF Monitor"
-subtitle: "Independent research data on the International Monetary Fund"
+# The heading is the tagline; the wordmark in the menu bar already gives the
+# name. `pagetitle` keeps the browser tab's "IMF Monitor" (plan decision 62).
+# Quarto's title banner shows the heading and the approved introduction
+# (`description`) on a sand band across the page.
+title: "Independent research data on the International Monetary Fund"
+pagetitle: "IMF Monitor"
+description: "IMF Monitor makes research data on the International Monetary Fund accessible to academics, policymakers, journalists, and civil society. The data are compiled by independent researchers, not published by the IMF. They draw on IMF documents and aim to let users trace results back to their documentary sources."
+title-block-banner: true
 ---
-
-::: {.lead}
-IMF Monitor makes research data on the International Monetary Fund accessible to academics, policymakers, journalists, and civil society. The data are compiled by independent researchers, not published by the IMF. They draw on IMF documents and aim to let users trace results back to their documentary sources.
-:::
 
 ## Datasets
 
@@ -23,3 +25,9 @@ IMF Monitor makes research data on the International Monetary Fund accessible to
 
 - [Other Data](other-data/index.qmd): the program reviews and IMF liquidity datasets, and data and code for selected publications.
 - [Replication Data](https://dataverse.harvard.edu/dataverse/imfmonitor): data and code for further publications, in the IMF Monitor collection on Harvard Dataverse.
+
+## Latest releases
+
+<!-- Drawn from the versions in data/datasets.yml, newest first. -->
+
+{{< dataset-releases 3 >}}

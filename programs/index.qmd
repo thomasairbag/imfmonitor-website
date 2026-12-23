@@ -1,7 +1,13 @@
 ---
 title: "Programs"
 dataset: programs
+# For search results and link previews: the tagline in data/datasets.yml.
+description: "Participation in IMF lending arrangements, by arrangement and as a yearly country panel."
 toc: true
+# The contents list in the right margin and, for phones, at the top of the
+# text (custom.scss shows one or the other). Set here, not for the whole
+# site: there it gives pages with no list an empty margin.
+toc-location: right-body
 ---
 
 <!-- Every number in this text comes from data/datasets.yml through

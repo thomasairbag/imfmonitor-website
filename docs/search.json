@@ -4,7 +4,7 @@
     "href": "technical-assistance/index.html",
     "title": "Technical Assistance",
     "section": "",
-    "text": "Skip to main content\nThe IMF Technical Assistance Dataset records the IMF’s technical assistance to member countries in 1964–1989: 2,511 short-term missions and 1,215 resident advisor assignments in 161 countries. It is compiled from IMF archival documents: annual technical assistance reports issued as Executive Board documents, and Secretary’s Circulars listing staff assignments. For each mission, it records the country, purpose, IMF department, staff, dates, and source document. A country-year panel counts missions and mission-months, overall and by department. The dataset will be released once the working paper that introduces it is published."
+    "text": "Skip to main content\nThe IMF Technical Assistance Dataset records the IMF’s technical assistance to member countries in 1964–1989: 2,511 short-term missions and 1,215 resident advisor assignments in 161 countries. It is compiled from IMF archival documents: annual technical assistance reports issued as Executive Board documents, and Secretary’s Circulars listing staff assignments. For each mission, it records the country, purpose, IMF department, staff, dates, and source document. A country-year panel counts missions and mission-months, overall and by department."
   },
   {
     "objectID": "technical-assistance/index.html#at-a-glance",
@@ -12,13 +12,6 @@
     "title": "Technical Assistance",
     "section": "At a glance",
     "text": "At a glance\n\n\nCoverage\n\n1964–1989; 161 countries\n\nVersion\n\nNot yet released\n\nUnit of observation\n\nCountry-mission (raw dataset); country-year (panel dataset)\n\nStatus\n\nForthcoming"
-  },
-  {
-    "objectID": "technical-assistance/index.html#downloads",
-    "href": "technical-assistance/index.html#downloads",
-    "title": "Technical Assistance",
-    "section": "Downloads",
-    "text": "Downloads\n\nNot yet released."
   },
   {
     "objectID": "technical-assistance/index.html#how-to-cite",
@@ -35,13 +28,6 @@
     "text": "Publications using the data\n\n\nGoes, I. & Stubbs, T. (2026). Embedded Expertise: The Political Economy of IMF Technical Assistance, 1964–1989. Working paper."
   },
   {
-    "objectID": "technical-assistance/index.html#version-history",
-    "href": "technical-assistance/index.html#version-history",
-    "title": "Technical Assistance",
-    "section": "Version history",
-    "text": "Version history\nNot yet released."
-  },
-  {
     "objectID": "other-data/index.html",
     "href": "other-data/index.html",
     "title": "Other Data",
@@ -49,53 +35,18 @@
     "text": "Skip to main content\nThe program reviews and IMF liquidity datasets, and the data and code behind four publications by IMF Monitor researchers. Both datasets download from this site. The replication packages, listed newest first, are on Harvard Dataverse."
   },
   {
-    "objectID": "other-data/index.html#reviews",
-    "href": "other-data/index.html#reviews",
+    "objectID": "other-data/index.html#datasets",
+    "href": "other-data/index.html#datasets",
     "title": "Other Data",
-    "section": "Program reviews",
-    "text": "Program reviews\nThe dates of IMF Executive Board meetings for 762 IMF programs in 133 countries, 1980–2015: the meeting that approved each program, the meetings that concluded its reviews, and the date proposed for each next review. Programs approved in 1978 and 1979 are included only if they ran into 1980. The Conditionality code uses the dataset to adjust conditions for program interruptions, and the Conditionality codebook describes its variables.\n\nCoverage: 1980–2015; 133 countries Available\n\n\n\n\nReviews dataset (IMFMonitor_Reviews.xlsx)\nExcel (.xlsx) · 230 KB\n\nDownload\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press.\nCopy citation"
+    "section": "Datasets",
+    "text": "Datasets\n\nProgram reviews\nThe dates of IMF Executive Board meetings for 762 IMF programs in 133 countries, 1980–2015: the meeting that approved each program, the meetings that concluded its reviews, and the date proposed for each next review. Programs approved in 1978 and 1979 are included only if they ran into 1980. The Conditionality code uses the dataset to adjust conditions for program interruptions, and the Conditionality codebook describes its variables.\n\nCoverage: 1980–2015; 133 countries Available\n\n\n\n\nReviews dataset (IMFMonitor_Reviews.xlsx)\nExcel (.xlsx) · 230 KB\n\nDownload\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press.\nCopy citation\n\n\n\n\nIMF liquidity\nThe liquidity of the IMF at the end of each of its financial years, 1947–2024: its usable resources (holdings of usable currencies and SDRs), its liquid liabilities (members’ reserve tranche positions and outstanding IMF borrowing), and the ratio of the two. The dataset follows the definition of Valentin Lang’s series for 1973–2013 and applies it to every year from 1947. The IMF published no total of usable currencies before 1973, so the figures for 1947–1972 are computed from the positions of individual members, which the workbook includes.\n\nCoverage: IMF financial years 1947–2024 Available\n\n\n\n\nCodebook (IMFMonitor_Liquidity_Codebook.pdf)\nPDF · 202 KB\n\nDownload\n\n\n\nDataset (IMFMonitor_Liquidity.xlsx)\nOne row per IMF financial year: usable resources, liquid liabilities, and the liquidity ratio, with sources. A second sheet holds the member positions behind the 1947–1972 figures.\nExcel (.xlsx) · 107 KB\n\nDownload\n\n\n\nHow to cite\n\nStubbs, T. (2026). IMF Liquidity Dataset, 1947–2024 (Version: November 2026). IMF Monitor. https://doi.org/10.7910/DVN/WXR8GS\nCopy citation"
   },
   {
-    "objectID": "other-data/index.html#liquidity",
-    "href": "other-data/index.html#liquidity",
+    "objectID": "other-data/index.html#replication-packages",
+    "href": "other-data/index.html#replication-packages",
     "title": "Other Data",
-    "section": "IMF liquidity",
-    "text": "IMF liquidity\nThe liquidity of the IMF at the end of each of its financial years, 1947–2024: its usable resources (holdings of usable currencies and SDRs), its liquid liabilities (members’ reserve tranche positions and outstanding IMF borrowing), and the ratio of the two. The dataset follows the definition of Valentin Lang’s series for 1973–2013 and applies it to every year from 1947. The IMF published no total of usable currencies before 1973, so the figures for 1947–1972 are computed from the positions of individual members, which the workbook includes.\n\nCoverage: IMF financial years 1947–2024 Available\n\n\n\n\nCodebook (IMFMonitor_Liquidity_Codebook.pdf)\nPDF · 202 KB\n\nDownload\n\n\n\nDataset (IMFMonitor_Liquidity.xlsx)\nOne row per IMF financial year: usable resources, liquid liabilities, and the liquidity ratio, with sources. A second sheet holds the member positions behind the 1947–1972 figures.\nExcel (.xlsx) · 107 KB\n\nDownload\n\n\n\nHow to cite\n\nStubbs, T. (2026). IMF Liquidity Dataset, 1947–2024 (Version: November 2026). IMF Monitor. https://doi.org/10.7910/DVN/WXR8GS\nCopy citation"
-  },
-  {
-    "objectID": "other-data/index.html#greening",
-    "href": "other-data/index.html#greening",
-    "title": "Other Data",
-    "section": "Greening the International Monetary Fund",
-    "text": "Greening the International Monetary Fund\nData and code for Greening the International Monetary Fund, on climate in IMF lending: the 247 conditions in 21 Resilience and Sustainability Facility arrangements approved from November 2022 to December 2024, and 100 IMF lending arrangements approved in 2020–2024, with each country’s climate vulnerability. A further workbook records how programs treated fossil fuels, renewable energy, carbon pricing, and energy subsidies.\n\nCoverage: 2020–2024 Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/8BSKWO)\nOne ZIP file (GREENBOOK_Replication.zip): Excel workbooks, a Stata dataset, Stata code, and figures · 2.0 MB\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2025). Greening the International Monetary Fund. Cambridge University Press. https://doi.org/10.1017/9781009697491\nCopy citation"
-  },
-  {
-    "objectID": "other-data/index.html#tax-advice",
-    "href": "other-data/index.html#tax-advice",
-    "title": "Other Data",
-    "section": "Tax advice",
-    "text": "Tax advice\nData and code for an article on the IMF’s tax advice: 1,049 tax reform proposals to 125 countries in IMF Article IV reports, 2022–2024. Each proposal is quoted with its rationale and classified by type of tax and by whether it is progressive or regressive.\n\nCoverage: 2022–2024; 125 countries Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/GNYXU1)\nFive files: Excel and Stata data, Stata and R code, and World Bank country boundaries\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2025). Progressive rhetoric, regressive reality: The IMF’s tax advice to 125 countries, 2022–2024. Global Policy, 16(4), 731–738. https://doi.org/10.1111/1758-5899.70052\nCopy citation"
-  },
-  {
-    "objectID": "other-data/index.html#social-spending-floors",
-    "href": "other-data/index.html#social-spending-floors",
-    "title": "Other Data",
-    "section": "Social spending floors",
-    "text": "Social spending floors\nData and code for an article on social spending in IMF lending: the social spending floors and budget balance targets in 27 Extended Credit Facility and Extended Fund Facility loans approved in 2020–2022. They give each floor’s definition, the quarterly targets and outcomes reported in the loan documents and reviews up to 31 August 2023, and projected government spending.\n\nCoverage: Loans approved in 2020–2022; 27 countries Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/KVVFV1)\nSSF_Data.xlsx holds the floors, targets, and outcomes. The Stata dataset (325 MB) holds the country-year fiscal and debt data the code uses.\nFour files: Excel and Stata data, Stata code, and the article’s tables in Excel\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2024). Social protection and the International Monetary Fund: Promise versus performance. Globalization and Health, 20, 41. https://doi.org/10.1186/s12992-024-01045-9\nCopy citation"
-  },
-  {
-    "objectID": "other-data/index.html#thousand-cuts",
-    "href": "other-data/index.html#thousand-cuts",
-    "title": "Other Data",
-    "section": "A Thousand Cuts",
-    "text": "A Thousand Cuts\nData and code for A Thousand Cuts, the book that the Conditionality codebook asks users to cite: a country-year dataset for 1980–2019 with its codebook, and the Stata code, tables, and figures for the book’s chapters.\n\nCoverage: 1980–2019 Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/DPV99L)\n60 files: Stata datasets and code, Excel tables and codebook, figures, and map files\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press. https://doi.org/10.1093/oso/9780190637736.001.0001\nCopy citation"
-  },
-  {
-    "objectID": "other-data/index.html#more-replication-data",
-    "href": "other-data/index.html#more-replication-data",
-    "title": "Other Data",
-    "section": "More replication data",
-    "text": "More replication data\nReplication data and code for further publications using IMF Monitor data are in the IMF Monitor collection on Harvard Dataverse."
+    "section": "Replication packages",
+    "text": "Replication packages\n\nGreening the International Monetary Fund\nData and code for Greening the International Monetary Fund, on climate in IMF lending: the 247 conditions in 21 Resilience and Sustainability Facility arrangements approved from November 2022 to December 2024, and 100 IMF lending arrangements approved in 2020–2024, with each country’s climate vulnerability. A further workbook records how programs treated fossil fuels, renewable energy, carbon pricing, and energy subsidies.\n\nCoverage: 2020–2024 Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/8BSKWO)\nOne ZIP file (GREENBOOK_Replication.zip): Excel workbooks, a Stata dataset, Stata code, and figures · 2.0 MB\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2025). Greening the International Monetary Fund. Cambridge University Press. https://doi.org/10.1017/9781009697491\nCopy citation\n\n\n\n\nTax advice\nData and code for an article on the IMF’s tax advice: 1,049 tax reform proposals to 125 countries in IMF Article IV reports, 2022–2024. Each proposal is quoted with its rationale and classified by type of tax and by whether it is progressive or regressive.\n\nCoverage: 2022–2024; 125 countries Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/GNYXU1)\nFive files: Excel and Stata data, Stata and R code, and World Bank country boundaries\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2025). Progressive rhetoric, regressive reality: The IMF’s tax advice to 125 countries, 2022–2024. Global Policy, 16(4), 731–738. https://doi.org/10.1111/1758-5899.70052\nCopy citation\n\n\n\n\nSocial spending floors\nData and code for an article on social spending in IMF lending: the social spending floors and budget balance targets in 27 Extended Credit Facility and Extended Fund Facility loans approved in 2020–2022. They give each floor’s definition, the quarterly targets and outcomes reported in the loan documents and reviews up to 31 August 2023, and projected government spending.\n\nCoverage: Loans approved in 2020–2022; 27 countries Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/KVVFV1)\nSSF_Data.xlsx holds the floors, targets, and outcomes. The Stata dataset (325 MB) holds the country-year fiscal and debt data the code uses.\nFour files: Excel and Stata data, Stata code, and the article’s tables in Excel\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2024). Social protection and the International Monetary Fund: Promise versus performance. Globalization and Health, 20, 41. https://doi.org/10.1186/s12992-024-01045-9\nCopy citation\n\n\n\n\nA Thousand Cuts\nData and code for A Thousand Cuts, the book that the Conditionality codebook asks users to cite: a country-year dataset for 1980–2019 with its codebook, and the Stata code, tables, and figures for the book’s chapters.\n\nCoverage: 1980–2019 Replication only\n\n\n\n\nReplication data and code (doi:10.7910/DVN/DPV99L)\n60 files: Stata datasets and code, Excel tables and codebook, figures, and map files\n\nHarvard Dataverse\n\n\n\nHow to cite\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press. https://doi.org/10.1093/oso/9780190637736.001.0001\nCopy citation\n\n\n\n\nMore replication data\nReplication data and code for further publications using IMF Monitor data are in the IMF Monitor collection on Harvard Dataverse."
   },
   {
     "objectID": "governance/index.html",
@@ -193,7 +144,7 @@
     "href": "conditionality/index.html#at-a-glance",
     "title": "Conditionality",
     "section": "At a glance",
-    "text": "At a glance\n\n\nCoverage\n\n1980–2019; conditions in 134 countries\n\nVersion\n\nOctober 2026\n\nUnit of observation\n\nCountry-year-condition (raw dataset); country-year (main dataset)\n\nStatus\n\nAvailable"
+    "text": "At a glance\n\n\nCoverage\n\n1980–2019; 134 countries\n\nVersion\n\nOctober 2026\n\nUnit of observation\n\nCountry-year-condition (raw dataset); country-year (main dataset)\n\nStatus\n\nAvailable"
   },
   {
     "objectID": "conditionality/index.html#downloads",
@@ -221,42 +172,49 @@
     "href": "conditionality/index.html#related-datasets",
     "title": "Conditionality",
     "section": "Related datasets",
-    "text": "Related datasets\n\n\nPrograms\nParticipation in IMF lending arrangements, by arrangement and as a yearly country panel.\nCoverage: 1952–2025; 202 independent states\nAvailable"
+    "text": "Related datasets\n\n\nPrograms\nParticipation in IMF lending arrangements, by arrangement and as a yearly country panel.\nCoverage: 1952–2025; 202 independent states\nVersion: October 2026"
   },
   {
     "objectID": "conditionality/index.html#publications-using-the-data",
     "href": "conditionality/index.html#publications-using-the-data",
     "title": "Conditionality",
     "section": "Publications using the data",
-    "text": "Publications using the data\n\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press. https://doi.org/10.1093/oso/9780190637736.001.0001\nReinsberg, B., Stubbs, T., & Bujnoch, L. (2023). Structural adjustment, alienation, and mass protest. Social Science Research, 109, 102777. https://doi.org/10.1016/j.ssresearch.2022.102777\nKentikelenis, A. & Stubbs, T. (2022). Austerity redux: The post-pandemic wave of budget cuts and the future of global public health. Global Policy, 13(1), 5–17. https://doi.org/10.1111/1758-5899.13028\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2022). Compliance, defiance, and the dependency trap: International Monetary Fund program interruptions and their impact on capital markets. Regulation & Governance, 16(4), 1022–1041. https://doi.org/10.1111/rego.12422\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2022). Unimplementable by design? Understanding (non-)compliance with International Monetary Fund policy conditionality. Governance, 35(3), 689–715. https://doi.org/10.1111/gove.12605\nReinsberg, B., Kentikelenis, A., & Stubbs, T. (2021). Creating crony capitalism: Neoliberal globalization and the fueling of corruption. Socio-Economic Review, 19(2), 607–634. https://doi.org/10.1093/ser/mwz039\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2020). Taxing the people, not trade: The International Monetary Fund and the structure of taxation in developing countries. Studies in Comparative International Development, 55(3), 278–304. https://doi.org/10.1007/s12116-020-09307-4\nReinsberg, B., Stubbs, T., Kentikelenis, A., & King, L. (2020). Bad governance: How privatization increases corruption in the developing world. Regulation & Governance, 14(4), 698–717. https://doi.org/10.1111/rego.12265\nStubbs, T., Reinsberg, B., Kentikelenis, A., & King, L. (2020). How to evaluate the effects of IMF conditionality: An extension of quantitative approaches and an empirical application to public education spending. Review of International Organizations, 15(1), 29–73. https://doi.org/10.1007/s11558-018-9332-5\nReinsberg, B., Kentikelenis, A., Stubbs, T., & King, L. (2019). The world system and the hollowing out of state capacity: How structural adjustment programs affect bureaucratic quality in developing countries. American Journal of Sociology, 124(4), 1222–1257. https://doi.org/10.1086/701703\nReinsberg, B., Stubbs, T., Kentikelenis, A., & King, L. (2019). The political economy of labor market deregulation during IMF interventions. International Interactions, 45(3), 532–559. https://doi.org/10.1080/03050629.2019.1582531\nStubbs, T., Kentikelenis, A., Stuckler, D., McKee, M., & King, L. (2017). The impact of IMF conditionality on government health expenditure: A cross-national analysis of 16 West African nations. Social Science & Medicine, 174, 220–227. https://doi.org/10.1016/j.socscimed.2016.12.016\nKentikelenis, A., Stubbs, T., & King, L. (2016). IMF conditionality and development policy space, 1985–2014. Review of International Political Economy, 23(4), 543–582. https://doi.org/10.1080/09692290.2016.1174953\nStubbs, T., Kentikelenis, A., & King, L. (2016). Catalyzing aid? The IMF and donor behavior in aid allocation. World Development, 78, 511–528. https://doi.org/10.1016/j.worlddev.2015.10.010"
+    "text": "Publications using the data\n\n\nKentikelenis, A. & Stubbs, T. (2023). A Thousand Cuts: Social Protection in the Age of Austerity. Oxford University Press. https://doi.org/10.1093/oso/9780190637736.001.0001\nStubbs, T., Reinsberg, B., Kentikelenis, A., & King, L. (2020). How to evaluate the effects of IMF conditionality: An extension of quantitative approaches and an empirical application to public education spending. Review of International Organizations, 15(1), 29–73. https://doi.org/10.1007/s11558-018-9332-5\nKentikelenis, A., Stubbs, T., & King, L. (2016). IMF conditionality and development policy space, 1985–2014. Review of International Political Economy, 23(4), 543–582. https://doi.org/10.1080/09692290.2016.1174953\n\n\n\nMore publications\n\n\nReinsberg, B., Stubbs, T., & Bujnoch, L. (2023). Structural adjustment, alienation, and mass protest. Social Science Research, 109, 102777. https://doi.org/10.1016/j.ssresearch.2022.102777\nKentikelenis, A. & Stubbs, T. (2022). Austerity redux: The post-pandemic wave of budget cuts and the future of global public health. Global Policy, 13(1), 5–17. https://doi.org/10.1111/1758-5899.13028\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2022). Compliance, defiance, and the dependency trap: International Monetary Fund program interruptions and their impact on capital markets. Regulation & Governance, 16(4), 1022–1041. https://doi.org/10.1111/rego.12422\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2022). Unimplementable by design? Understanding (non-)compliance with International Monetary Fund policy conditionality. Governance, 35(3), 689–715. https://doi.org/10.1111/gove.12605\nReinsberg, B., Kentikelenis, A., & Stubbs, T. (2021). Creating crony capitalism: Neoliberal globalization and the fueling of corruption. Socio-Economic Review, 19(2), 607–634. https://doi.org/10.1093/ser/mwz039\nReinsberg, B., Stubbs, T., & Kentikelenis, A. (2020). Taxing the people, not trade: The International Monetary Fund and the structure of taxation in developing countries. Studies in Comparative International Development, 55(3), 278–304. https://doi.org/10.1007/s12116-020-09307-4\nReinsberg, B., Stubbs, T., Kentikelenis, A., & King, L. (2020). Bad governance: How privatization increases corruption in the developing world. Regulation & Governance, 14(4), 698–717. https://doi.org/10.1111/rego.12265\nReinsberg, B., Kentikelenis, A., Stubbs, T., & King, L. (2019). The world system and the hollowing out of state capacity: How structural adjustment programs affect bureaucratic quality in developing countries. American Journal of Sociology, 124(4), 1222–1257. https://doi.org/10.1086/701703\nReinsberg, B., Stubbs, T., Kentikelenis, A., & King, L. (2019). The political economy of labor market deregulation during IMF interventions. International Interactions, 45(3), 532–559. https://doi.org/10.1080/03050629.2019.1582531\nStubbs, T., Kentikelenis, A., Stuckler, D., McKee, M., & King, L. (2017). The impact of IMF conditionality on government health expenditure: A cross-national analysis of 16 West African nations. Social Science & Medicine, 174, 220–227. https://doi.org/10.1016/j.socscimed.2016.12.016\nStubbs, T., Kentikelenis, A., & King, L. (2016). Catalyzing aid? The IMF and donor behavior in aid allocation. World Development, 78, 511–528. https://doi.org/10.1016/j.worlddev.2015.10.010"
   },
   {
     "objectID": "conditionality/index.html#version-history",
     "href": "conditionality/index.html#version-history",
     "title": "Conditionality",
     "section": "Version history",
-    "text": "Version history\n\nOctober 2026\nRemoves the 21 program participation indicators added in March 2026: program participation is now recorded in the Programs dataset. The data are otherwise unchanged, and the main and raw datasets are identical to those of July 2023. The codebook drops its sections on program participation and the programs dataset, and the code no longer needs the programs file.\nCurrent release: its files are under Downloads.\n\n\nMarch 2026 (v2.1)\nAdds 21 indicators of IMF program participation to the main dataset: the number of months a program was in force in each year, and several yes-or-no measures of whether one was in force, each for all, concessional, and non-concessional programs. The codebook gains sections on these indicators and on the programs dataset, and a note on grouping the policy areas into broader categories. All other variables, and the raw dataset, are unchanged from July 2023.\n\n\n\n\nCodebook (v2026-03_IMFMonitor_Conditionality_Codebook.pdf)\nPDF · 601 KB\n\nDownload\n\n\n\nMain dataset (v2026-03_IMFMonitor_Conditionality_Main.zip)\nStata (.dta) in ZIP · 241 KB\n\nDownload\n\n\n\nCode (v2026-03_IMFMonitor_Conditionality_Code.zip)\nStata do-file and World Bank income groups (.xls) in ZIP · 69 KB\n\nDownload\n\n\n\n\n\nJuly 2023 (v2.0)\nExtends coverage from 1980–2014 to 1980–2019, and from 216 to 220 countries and territories, with 65,894 conditions in all. It also revises the coding of some conditions from 1980–2014: for example, structural performance criteria in 2009 are no longer recoded as structural benchmarks, and conditions from previously embargoed documents are added. The codebook’s section on dataset updates lists each change. This release’s files are not offered separately: its main and raw datasets are identical to those of October 2026.\n\n\nSeptember 2017 (v1.0)\nFirst release, covering 1980–2014 for 216 countries and territories, with 58,406 conditions in the main dataset. Its codebook asks users to cite Kentikelenis, Stubbs, and King (2016).\n\n\n\n\nCodebook (v2017-09_IMFMonitor_Conditionality_Codebook.pdf)\nPDF · 2.0 MB\n\nDownload\n\n\n\nMain dataset (v2017-09_IMFMonitor_Conditionality_Main.zip)\nStata (.dta) in ZIP · 208 KB\n\nDownload\n\n\n\nRaw dataset (v2017-09_IMFMonitor_Conditionality_Raw.xlsx)\nExcel (.xlsx) · 4.1 MB\n\nDownload"
+    "text": "Version history\n\nOctober 2026\nRemoves the 21 program participation indicators added in March 2026: program participation is now recorded in the Programs dataset. The data are otherwise unchanged, and the main and raw datasets are identical to those of July 2023. The codebook drops its sections on program participation and the programs dataset, and the code no longer needs the programs file.\nCurrent release: its files are under Downloads.\n\n\nMarch 2026 (v2.1)\n\nAdds 21 indicators of IMF program participation to the main dataset: the number of months a program was in force in each year, and several yes-or-no measures of whether one was in force, each for all, concessional, and non-concessional programs. The codebook gains sections on these indicators and on the programs dataset, and a note on grouping the policy areas into broader categories. All other variables, and the raw dataset, are unchanged from July 2023.\n\n\n\n\nCodebook (v2026-03_IMFMonitor_Conditionality_Codebook.pdf)\nPDF · 601 KB\n\nDownload\n\n\n\nMain dataset (v2026-03_IMFMonitor_Conditionality_Main.zip)\nStata (.dta) in ZIP · 241 KB\n\nDownload\n\n\n\nCode (v2026-03_IMFMonitor_Conditionality_Code.zip)\nStata do-file and World Bank income groups (.xls) in ZIP · 69 KB\n\nDownload\n\n\n\n\n\n\nJuly 2023 (v2.0)\n\nExtends coverage from 1980–2014 to 1980–2019, and from 216 to 220 countries and territories, with 65,894 conditions in all. It also revises the coding of some conditions from 1980–2014: for example, structural performance criteria in 2009 are no longer recoded as structural benchmarks, and conditions from previously embargoed documents are added. The codebook’s section on dataset updates lists each change. This release’s files are not offered separately: its main and raw datasets are identical to those of October 2026.\n\n\n\nSeptember 2017 (v1.0)\n\nFirst release, covering 1980–2014 for 216 countries and territories, with 58,406 conditions in the main dataset. Its codebook asks users to cite Kentikelenis, Stubbs, and King (2016).\n\n\n\n\nCodebook (v2017-09_IMFMonitor_Conditionality_Codebook.pdf)\nPDF · 2.0 MB\n\nDownload\n\n\n\nMain dataset (v2017-09_IMFMonitor_Conditionality_Main.zip)\nStata (.dta) in ZIP · 208 KB\n\nDownload\n\n\n\nRaw dataset (v2017-09_IMFMonitor_Conditionality_Raw.xlsx)\nExcel (.xlsx) · 4.1 MB\n\nDownload"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "IMF Monitor",
+    "title": "Independent research data on the International Monetary Fund",
     "section": "",
     "text": "Skip to main content"
   },
   {
     "objectID": "index.html#datasets",
     "href": "index.html#datasets",
-    "title": "IMF Monitor",
+    "title": "Independent research data on the International Monetary Fund",
     "section": "Datasets",
-    "text": "Datasets\n\n\nConditionality\nPolicy conditions attached to IMF lending programs, classified by type and policy area.\nCoverage: 1980–2019; conditions in 134 countries\nAvailable\n\n\nPrograms\nParticipation in IMF lending arrangements, by arrangement and as a yearly country panel.\nCoverage: 1952–2025; 202 independent states\nAvailable\n\n\nGovernance\nIMF Executive Board discussions of individual countries, with the full text of each comment.\nCoverage: 1995–2015; 142 countries\nAvailable\n\n\nTechnical Assistance\nIMF technical assistance missions and resident advisors, by country and IMF department.\nCoverage: 1964–1989; 161 countries\nForthcoming"
+    "text": "Datasets\n\n\nConditionality\nPolicy conditions attached to IMF lending programs, classified by type and policy area.\nCoverage: 1980–2019; 134 countries\nVersion: October 2026\n\n\nPrograms\nParticipation in IMF lending arrangements, by arrangement and as a yearly country panel.\nCoverage: 1952–2025; 202 independent states\nVersion: October 2026\n\n\nGovernance\nIMF Executive Board discussions of individual countries, with the full text of each comment.\nCoverage: 1995–2015; 142 countries\nVersion: January 2025\n\n\nTechnical Assistance\nIMF technical assistance missions and resident advisors, by country and IMF department.\nCoverage: 1964–1989; 161 countries\nForthcoming"
   },
   {
     "objectID": "index.html#more-data",
     "href": "index.html#more-data",
-    "title": "IMF Monitor",
+    "title": "Independent research data on the International Monetary Fund",
     "section": "More data",
     "text": "More data\n\nOther Data: the program reviews and IMF liquidity datasets, and data and code for selected publications.\nReplication Data: data and code for further publications, in the IMF Monitor collection on Harvard Dataverse."
+  },
+  {
+    "objectID": "index.html#latest-releases",
+    "href": "index.html#latest-releases",
+    "title": "Independent research data on the International Monetary Fund",
+    "section": "Latest releases",
+    "text": "Latest releases\n\n\n\nNovember 2026IMF liquidity: first release\nOctober 2026Conditionality: new release\nOctober 2026Programs: new release"
   },
   {
     "objectID": "programs/index.html",
@@ -298,7 +256,7 @@
     "href": "programs/index.html#related-datasets",
     "title": "Programs",
     "section": "Related datasets",
-    "text": "Related datasets\n\n\nConditionality\nPolicy conditions attached to IMF lending programs, classified by type and policy area.\nCoverage: 1980–2019; conditions in 134 countries\nAvailable"
+    "text": "Related datasets\n\n\nConditionality\nPolicy conditions attached to IMF lending programs, classified by type and policy area.\nCoverage: 1980–2019; 134 countries\nVersion: October 2026"
   },
   {
     "objectID": "programs/index.html#publications-using-the-data",
@@ -312,6 +270,6 @@
     "href": "programs/index.html#version-history",
     "title": "Programs",
     "section": "Version history",
-    "text": "Version history\n\nOctober 2026\nReplaces the hand-coded June 2020 file with a dataset built by two R scripts from the IMF’s History of Lending Commitments page, with 102 arrangements and outright purchases that the page does not show added from other IMF sources. Coverage extends from 1980–2019 to 1952–2025, and a new panel dataset gives yearly program participation indicators for every independent state. The dataset has its own codebook. The indicators have the same names as the 21 in the March 2026 Conditionality release, but are built from the new data and count months differently: a program in force from March to September of one year now counts as seven months, not six. In November 2026 the workbooks were reissued with the same data: each now opens with a Notes sheet, the data are on a sheet named Data (formerly Arrangements in the raw dataset and Country_Year in the panel), and the scripts’ run records and diagnostic tables are left out.\nCurrent release: its files are under Downloads.\n\n\nJune 2020\nCoded by hand from IMF documents: 1,284 arrangements in 144 countries, approved from April 1978 to December 2019. It was offered with the March 2026 Conditionality release, whose codebook lists its variables.\n\n\n\n\nPrograms dataset (v2020-06_IMFMonitor_Programs.xlsx)\nExcel (.xlsx) · 150 KB\n\nDownload"
+    "text": "Version history\n\nOctober 2026\nReplaces the hand-coded June 2020 file with a dataset built by two R scripts from the IMF’s History of Lending Commitments page, with 102 arrangements and outright purchases that the page does not show added from other IMF sources. Coverage extends from 1980–2019 to 1952–2025, and a new panel dataset gives yearly program participation indicators for every independent state. The dataset has its own codebook. The indicators have the same names as the 21 in the March 2026 Conditionality release, but are built from the new data and count months differently: a program in force from March to September of one year now counts as seven months, not six. In November 2026 the workbooks were reissued with the same data: each now opens with a Notes sheet, the data are on a sheet named Data (formerly Arrangements in the raw dataset and Country_Year in the panel), and the scripts’ run records and diagnostic tables are left out.\nCurrent release: its files are under Downloads.\n\n\nJune 2020\n\nCoded by hand from IMF documents: 1,284 arrangements in 144 countries, approved from April 1978 to December 2019. It was offered with the March 2026 Conditionality release, whose codebook lists its variables.\n\n\n\n\nPrograms dataset (v2020-06_IMFMonitor_Programs.xlsx)\nExcel (.xlsx) · 150 KB\n\nDownload"
   }
 ]

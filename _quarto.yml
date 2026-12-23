@@ -37,6 +37,14 @@ website:
   # Bar mark wordmark and tab icon (plan decision 21). R/make-favicon.R draws
   # the icon.
   favicon: images/favicon.png
+  # A page's title and `description` as a preview when its link is shared.
+  # Quarto adds the page's first picture, so a dataset page's preview shows
+  # its first figure; About opts out (`image: false`), and the other pages
+  # have no picture.
+  open-graph: true
+  twitter-card: true
+  # A "Back to top" link at the foot of any page longer than the window.
+  back-to-top-navigation: true
   navbar:
     logo: images/logo-mark.svg
     # Quarto makes the logo a link of its own, separate from the title, so it
@@ -62,17 +70,22 @@ website:
       # (Thomas, 23 October 2026; plan decision 60).
       - text: About
         href: about/index.qmd
-  # Across the full width, as GOV.UK's and ONS's footers are: on the left the
-  # reuse sentence, the site's only licence statement, and the independence
-  # note linking to the full statement on About; on the right the copyright
-  # line and contact (Thomas, 26 October 2026; plan decisions 50 and 76).
+  # A band across the full width, with one line of text in the column of the
+  # page's text, as GOV.UK's and ONS's footers are: the reuse statement (the
+  # site's only licence statement), the copyright line, which carries the
+  # independence note, linking to the full statement on About, and the
+  # contact address, with a centre dot between each (Thomas, 23 December
+  # 2026). The statement is short so that all three fit on one line: with
+  # their dots they are about 783px long in a 799px column, so measure
+  # before lengthening any of them.
+  # custom.scss joins the two paragraphs below with the first dot and spaces
+  # both dots alike; the second dot has no spaces around it here because its
+  # spacing is set there.
   page-footer:
     left: |
-      You may reuse IMF Monitor data provided you cite it ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).\
-      IMF Monitor is an [independent academic project](/about/index.qmd#independence), not affiliated with the International Monetary Fund.
-    right: |
-      © 2026 IMF Monitor\
-      [thomas.stubbs@rhul.ac.uk](mailto:thomas.stubbs@rhul.ac.uk)
+      Data may be reused if cited ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+
+      © 2026 IMF Monitor, an [independent academic project](/about/index.qmd#independence)[·]{.footer-sep aria-hidden="true"}[thomas.stubbs@rhul.ac.uk](mailto:thomas.stubbs@rhul.ac.uk)
 
 format:
   html:
@@ -85,6 +98,10 @@ format:
       - default
       - styles/custom.scss
     css: styles/fonts.css
+    # A page's `description` is for search results and link previews, so it
+    # isn't printed under the page's title. Home's banner, which shows the
+    # introduction, ignores this.
+    hide-description: true
     # Page titles read "Governance | IMF Monitor", as on the Wix site; Quarto
     # writes "Governance – IMF Monitor" (plan decision 62).
     template-partials:

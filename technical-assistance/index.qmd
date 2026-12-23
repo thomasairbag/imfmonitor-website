@@ -1,21 +1,32 @@
 ---
 title: "Technical Assistance"
 dataset: technical-assistance
+# For search results and link previews: the tagline in data/datasets.yml.
+description: "IMF technical assistance missions and resident advisors, by country and IMF department."
 toc: true
+# The contents list in the right margin and, for phones, at the top of the
+# text (custom.scss shows one or the other). Set here, not for the whole
+# site: there it gives pages with no list an empty margin.
+toc-location: right-body
 ---
 
 <!-- Every number in this text comes from data/datasets.yml through
      dataset-value; the sources there name the file behind each one. -->
 
-The IMF Technical Assistance Dataset records the IMF's technical assistance to member countries in {{< dataset-value period >}}: {{< dataset-value counts.missions >}} short-term missions and {{< dataset-value counts.advisors >}} resident advisor assignments in {{< dataset-value counts.countries >}} countries. It is compiled from IMF archival documents: annual technical assistance reports issued as Executive Board documents, and Secretary's Circulars listing staff assignments. For each mission, it records the country, purpose, IMF department, staff, dates, and source document. A country-year panel counts missions and mission-months, overall and by department. The dataset will be released once the working paper that introduces it is published.
+The IMF Technical Assistance Dataset records the IMF's technical assistance to member countries in {{< dataset-value period >}}: {{< dataset-value counts.missions >}} short-term missions and {{< dataset-value counts.advisors >}} resident advisor assignments in {{< dataset-value counts.countries >}} countries. It is compiled from IMF archival documents: annual technical assistance reports issued as Executive Board documents, and Secretary's Circulars listing staff assignments. For each mission, it records the country, purpose, IMF department, staff, dates, and source document. A country-year panel counts missions and mission-months, overall and by department.
+
+::: {.status-note}
+**Forthcoming.** The dataset will be released once the working paper that introduces it is published.
+:::
 
 ## At a glance
 
 {{< dataset-glance >}}
 
-## Downloads
-
-{{< dataset-downloads >}}
+<!-- No Downloads or Version history section until the dataset is released:
+     each would say only "Not yet released", which the note above and the
+     panel already do (Thomas, 23 December 2026). At release, add both back
+     in the order of the other dataset pages and take the note out. -->
 
 ## How to cite
 
@@ -30,7 +41,3 @@ The IMF Technical Assistance Dataset records the IMF's technical assistance to m
      21 October 2026: cite it until the dataset is released. -->
 
 - Goes, I. & Stubbs, T. (2026). *Embedded Expertise: The Political Economy of IMF Technical Assistance, 1964–1989*. Working paper.
-
-## Version history
-
-{{< dataset-history >}}

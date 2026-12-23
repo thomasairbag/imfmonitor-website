@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="The program reviews and IMF liquidity datasets, and data and code for selected publications.">
 
 <title>Other Data | IMF Monitor</title>
 <style>
@@ -43,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2131ca5729be5f0b04225e22d8b577a0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bf552bcc7c5691148e96e65d34b82e85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -84,6 +85,12 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 
 
 <link rel="stylesheet" href="../styles/fonts.css">
+<meta property="og:title" content="Other Data – IMF Monitor">
+<meta property="og:description" content="The program reviews and IMF liquidity datasets, and data and code for selected publications.">
+<meta property="og:site_name" content="IMF Monitor">
+<meta name="twitter:title" content="Other Data – IMF Monitor">
+<meta name="twitter:description" content="The program reviews and IMF liquidity datasets, and data and code for selected publications.">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://imfmonitor.org/other-data/">
 </head>
 
@@ -144,17 +151,23 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="2">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#reviews" id="toc-reviews" class="nav-link active" data-scroll-target="#reviews">Program reviews</a></li>
+  <li><a href="#datasets" id="toc-datasets" class="nav-link active" data-scroll-target="#datasets">Datasets</a>
+  <ul class="collapse">
+  <li><a href="#reviews" id="toc-reviews" class="nav-link" data-scroll-target="#reviews">Program reviews</a></li>
   <li><a href="#liquidity" id="toc-liquidity" class="nav-link" data-scroll-target="#liquidity">IMF liquidity</a></li>
+  </ul></li>
+  <li><a href="#replication-packages" id="toc-replication-packages" class="nav-link" data-scroll-target="#replication-packages">Replication packages</a>
+  <ul class="collapse">
   <li><a href="#greening" id="toc-greening" class="nav-link" data-scroll-target="#greening"><em>Greening the International Monetary Fund</em></a></li>
   <li><a href="#tax-advice" id="toc-tax-advice" class="nav-link" data-scroll-target="#tax-advice">Tax advice</a></li>
   <li><a href="#social-spending-floors" id="toc-social-spending-floors" class="nav-link" data-scroll-target="#social-spending-floors">Social spending floors</a></li>
   <li><a href="#thousand-cuts" id="toc-thousand-cuts" class="nav-link" data-scroll-target="#thousand-cuts"><em>A Thousand Cuts</em></a></li>
   <li><a href="#more-replication-data" id="toc-more-replication-data" class="nav-link" data-scroll-target="#more-replication-data">More replication data</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -188,13 +201,35 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 
 </header>
 
-
+<nav id="TOC-body" role="doc-toc">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#datasets" id="toc-datasets">Datasets</a>
+  <ul>
+  <li><a href="#reviews" id="toc-reviews">Program reviews</a></li>
+  <li><a href="#liquidity" id="toc-liquidity">IMF liquidity</a></li>
+  </ul></li>
+  <li><a href="#replication-packages" id="toc-replication-packages">Replication packages</a>
+  <ul>
+  <li><a href="#greening" id="toc-greening"><em>Greening the International Monetary Fund</em></a></li>
+  <li><a href="#tax-advice" id="toc-tax-advice">Tax advice</a></li>
+  <li><a href="#social-spending-floors" id="toc-social-spending-floors">Social spending floors</a></li>
+  <li><a href="#thousand-cuts" id="toc-thousand-cuts"><em>A Thousand Cuts</em></a></li>
+  <li><a href="#more-replication-data" id="toc-more-replication-data">More replication data</a></li>
+  </ul></li>
+  </ul>
+</nav>
 <!-- Every number in this text comes from data/datasets.yml through
      dataset-value; the sources there name the file behind each one. Each
-     heading's anchor is its record's id, which links to it use. -->
+     entry's heading is anchored by its record's id, which links to it use.
+     The entries sit in two groups, datasets and replication packages
+     (Thomas, 23 December 2026). -->
 <p>The program reviews and IMF liquidity datasets, and the data and code behind four publications by IMF Monitor researchers. Both datasets download from this site. The replication packages, listed newest first, are on Harvard Dataverse.</p>
-<section id="reviews" class="level2">
-<h2 class="anchored" data-anchor-id="reviews">Program reviews</h2>
+<section id="datasets" class="level2 data-group">
+<h2 class="data-group anchored" data-anchor-id="datasets">Datasets</h2>
+<section id="reviews" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="reviews">Program reviews</h3>
 <p>The dates of IMF Executive Board meetings for 762 IMF programs in 133 countries, 1980–2015: the meeting that approved each program, the meetings that concluded its reviews, and the date proposed for each next review. Programs approved in 1978 and 1979 are included only if they ran into 1980. The <a href="../conditionality/index.html">Conditionality</a> code uses the dataset to adjust conditions for program interruptions, and the <a href="../conditionality/index.html#downloads">Conditionality codebook</a> describes its variables.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> 1980–2015; 133 countries <span class="status status-available">Available</span></p>
@@ -216,8 +251,8 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="liquidity" class="level2">
-<h2 class="anchored" data-anchor-id="liquidity">IMF liquidity</h2>
+<section id="liquidity" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="liquidity">IMF liquidity</h3>
 <p>The liquidity of the IMF at the end of each of its financial years, 1947–2024: its usable resources (holdings of usable currencies and SDRs), its liquid liabilities (members’ reserve tranche positions and outstanding IMF borrowing), and the ratio of the two. The dataset follows the definition of Valentin Lang’s series for 1973–2013 and applies it to every year from 1947. The IMF published no total of usable currencies before 1973, so the figures for 1947–1972 are computed from the positions of individual members, which the workbook includes.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> IMF financial years 1947–2024 <span class="status status-available">Available</span></p>
@@ -247,8 +282,11 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="greening" class="level2">
-<h2 class="anchored" data-anchor-id="greening"><em>Greening the International Monetary Fund</em></h2>
+</section>
+<section id="replication-packages" class="level2 data-group">
+<h2 class="data-group anchored" data-anchor-id="replication-packages">Replication packages</h2>
+<section id="greening" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="greening"><em>Greening the International Monetary Fund</em></h3>
 <p>Data and code for <em>Greening the International Monetary Fund</em>, on climate in IMF lending: the 247 conditions in 21 Resilience and Sustainability Facility arrangements approved from November 2022 to December 2024, and 100 IMF lending arrangements approved in 2020–2024, with each country’s climate vulnerability. A further workbook records how programs treated fossil fuels, renewable energy, carbon pricing, and energy subsidies.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> 2020–2024 <span class="status status-replication-only">Replication only</span></p>
@@ -270,8 +308,8 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="tax-advice" class="level2">
-<h2 class="anchored" data-anchor-id="tax-advice">Tax advice</h2>
+<section id="tax-advice" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="tax-advice">Tax advice</h3>
 <p>Data and code for an article on the IMF’s tax advice: 1,049 tax reform proposals to 125 countries in IMF Article IV reports, 2022–2024. Each proposal is quoted with its rationale and classified by type of tax and by whether it is progressive or regressive.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> 2022–2024; 125 countries <span class="status status-replication-only">Replication only</span></p>
@@ -293,8 +331,8 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="social-spending-floors" class="level2">
-<h2 class="anchored" data-anchor-id="social-spending-floors">Social spending floors</h2>
+<section id="social-spending-floors" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="social-spending-floors">Social spending floors</h3>
 <p>Data and code for an article on social spending in IMF lending: the social spending floors and budget balance targets in 27 Extended Credit Facility and Extended Fund Facility loans approved in 2020–2022. They give each floor’s definition, the quarterly targets and outcomes reported in the loan documents and reviews up to 31 August 2023, and projected government spending.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> Loans approved in 2020–2022; 27 countries <span class="status status-replication-only">Replication only</span></p>
@@ -317,8 +355,8 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="thousand-cuts" class="level2">
-<h2 class="anchored" data-anchor-id="thousand-cuts"><em>A Thousand Cuts</em></h2>
+<section id="thousand-cuts" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="thousand-cuts"><em>A Thousand Cuts</em></h3>
 <p>Data and code for <em>A Thousand Cuts</em>, the book that the <a href="../conditionality/index.html">Conditionality</a> codebook asks users to cite: a country-year dataset for 1980–2019 with its codebook, and the Stata code, tables, and figures for the book’s chapters.</p>
 <div class="dataset-entry">
 <p><span class="card-label">Coverage:</span> 1980–2019 <span class="status status-replication-only">Replication only</span></p>
@@ -340,14 +378,15 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 </div>
 </div>
 </section>
-<section id="more-replication-data" class="level2">
-<h2 class="anchored" data-anchor-id="more-replication-data">More replication data</h2>
+<section id="more-replication-data" class="level3 data-entry">
+<h3 class="data-entry anchored" data-anchor-id="more-replication-data">More replication data</h3>
 <p>Replication data and code for further publications using IMF Monitor data are in the <a href="https://dataverse.harvard.edu/dataverse/imfmonitor">IMF Monitor collection on Harvard Dataverse</a>.</p>
 
 
 </section>
+</section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
   // Copy button in citation boxes (the dataset-cite shortcode). The button
   // shows the result; the box's hidden status line tells screen readers.
@@ -777,16 +816,15 @@ gtag('config', 'G-3EFVFHWD59', { 'anonymize_ip': true});
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>You may reuse IMF Monitor data provided you cite it (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).<br>
-IMF Monitor is an <a href="../about/index.html#independence">independent academic project</a>, not affiliated with the International Monetary Fund.</p>
+<p>Data may be reused if cited (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+<p>© 2026 IMF Monitor, an <a href="../about/index.html#independence">independent academic project</a><span class="footer-sep" aria-hidden="true">·</span><a href="mailto:thomas.stubbs@rhul.ac.uk">thomas.stubbs@rhul.ac.uk</a></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>© 2026 IMF Monitor<br>
-<a href="mailto:thomas.stubbs@rhul.ac.uk">thomas.stubbs@rhul.ac.uk</a></p>
-</div>
+      &nbsp;
+    </div>
   </div>
 </footer>
 

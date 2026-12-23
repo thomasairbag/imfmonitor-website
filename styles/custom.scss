@@ -19,6 +19,9 @@ $navbar-bg:    $imfm-primary;
 $navbar-fg:    #FFFFFF;
 $footer-bg:    $imfm-sand;
 $footer-fg:    $imfm-text;
+// Home's title banner; Quarto's default is the menu bar's green.
+$title-banner-bg:    $imfm-sand;
+$title-banner-color: $imfm-text;
 
 // Source Serif 4 and Source Sans 3 (SIL OFL), self-hosted from fonts/ and
 // declared in styles/fonts.css. System fonts remain as fallbacks.
@@ -84,7 +87,7 @@ $navbar-nav-link-padding-x: 0.4rem;
 
 // Quarto's quarto-nav.js adds this rule once the page has loaded, so that a
 // section link stops below the fixed menu bar. For a page opened at a section
-// link (such as #independence from the footer note) that is too late: the
+// link (such as Conditionality's #downloads from Other Data) that is too late: the
 // browser has already scrolled, and the menu bar covers the heading.
 // Declaring the rule here makes it apply from the start: 77px is the menu
 // bar's 61px plus a 1rem gap, so a heading with no top margin (About's
@@ -95,6 +98,180 @@ section:target::before {
   display: block;
   height: 77px;
   margin: -77px 0 0;
+}
+
+// On a page shorter than the window, the footer sits at the window's bottom
+// edge. Quarto's script does this by giving the content a minimum height of
+// the window less the menu bar and footer, written on the element itself. It
+// doesn't subtract Home's banner, which sits outside the content: on a tall
+// screen Home was a banner's height taller than the window, with that much
+// empty space above the footer and a scrollbar it didn't need. Here the page
+// is a column that fills the window and the content takes whatever is left,
+// so the script's height is switched off; only !important outranks a style
+// written on the element. On screen only: browsers break a printed page
+// poorly inside a flex column.
+@media screen {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  #quarto-content.quarto-container {
+    flex: 1 0 auto;
+    min-height: 0 !important;
+  }
+}
+
+// Home's banner: the tagline as the page's heading, with the introduction
+// below it at the size of body text. Only Home sets `title-block-banner`.
+// The heading shrinks on narrower screens, as Bootstrap's headings do, and
+// its lines are balanced so the last isn't a stray word or two.
+
+.quarto-title-banner {
+  margin-bottom: 0;
+
+  .quarto-title .title {
+    @include font-size(2.5rem);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  // The introduction uses the column's whole width, where it takes three
+  // lines. In a narrower column its lines are balanced, so that its last
+  // two words don't sit on a line of their own.
+  .description {
+    @include media-breakpoint-down(xl) {
+      text-wrap: balance;
+    }
+  }
+}
+
+// The space around the band's lower edge. With Quarto's own spacing the
+// first heading was 92px below the introduction, 44px of it inside the band
+// and 48px under it, against 34px above each later heading, so the band
+// looked detached from the page it opens (Thomas, 23 December 2026). Now the
+// band's padding is smaller and the heading follows 1.625rem below its edge:
+// about 59px from introduction to heading, with the edge near the middle.
+// The band keeps a little more room above its heading than below its text.
+#title-block-header.page-full {
+  margin-block-end: 0;
+
+  .quarto-title-banner {
+    padding-top: 2rem;
+    padding-bottom: 1.75rem;
+
+    @include media-breakpoint-down(lg) {
+      padding-top: 1.25rem;
+      padding-bottom: 1.5rem;
+    }
+  }
+
+  + #quarto-content > main {
+    margin-top: 1.625rem;
+    padding-top: 0;
+
+    // first-of-type: a script comes before the first section in the page.
+    > section:first-of-type > h2 {
+      margin-top: 0;
+    }
+  }
+}
+
+// Quarto's title block sets this margin to zero with a selector of an id and
+// two classes, which this one has to outrank.
+#title-block-header.quarto-title-block.default .quarto-title-banner .description {
+  margin-top: 0.75rem;
+}
+
+// "On this page" where there is no margin for it. From 768px Quarto shows
+// the list in the right margin; below that it showed none, and on a phone a
+// dataset page is six screens long. `toc-location: right-body` makes Quarto
+// write the list a second time, at the top of the text, which it hides on
+// phones; here that copy shows below 768px, as a short run of links, and is
+// hidden from 768px. A page with two levels (Other Data) gets a line for
+// each group, with its entries below.
+
+nav#TOC-body {
+  display: none;
+
+  @include media-breakpoint-down(md) {
+    display: block;
+    margin: 0 0 1.25rem;
+    font-size: 0.9375rem;
+    line-height: 1.9;
+
+    // A label, not one of the page's section headings.
+    #toc-title {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-family: $font-family-sans-serif;
+      font-size: inherit;
+      font-weight: 600;
+      line-height: inherit;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      display: inline;
+    }
+
+    // The dot stays with the link before it, so no line starts with one. A
+    // group's own line has none.
+    li:not(:last-child):not(:has(> ul))::after {
+      content: "\00a0·";
+      color: $imfm-muted;
+    }
+
+    a {
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+
+    li:has(> ul) {
+      display: block;
+
+      > a {
+        color: $imfm-text;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+// Quarto's "Back to top", which appears as the reader scrolls back up a long
+// page: in the site's green, with a border in place of a heavy shadow. It is
+// a link with no address, so it needs the pointer set. It floats above the
+// window's bottom edge by more than the footer's height (65 to 90px; up to
+// 134px on a phone), so at the foot of a page it rests in the space above
+// the footer, not over its text.
+
+#quarto-back-to-top {
+  bottom: 6.5rem;
+
+  @include media-breakpoint-down(sm) {
+    bottom: 9.5rem;
+  }
+
+  border: 1px solid $imfm-rule;
+  box-shadow: 0 0.125rem 0.5rem rgba($imfm-text, 0.15);
+  color: $imfm-primary;
+  font-size: 0.875rem;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $imfm-primary;
+  }
 }
 
 // Text
@@ -167,11 +344,18 @@ a.uri {
 
 // Dataset cards (Home and related datasets)
 
+// min() keeps a card within a screen narrower than 17rem plus margins, as
+// for the team below. A card on its own (Related datasets) takes the whole
+// width, not half of it beside an empty space.
 .dataset-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
   gap: 1rem;
   margin: 1rem 0 2rem;
+
+  > .dataset-card:only-child {
+    grid-column: 1 / -1;
+  }
 }
 
 .dataset-card {
@@ -341,6 +525,16 @@ a.uri {
   flex: none;
 }
 
+// On a phone the Download and Copy citation buttons are 44px tall, the usual
+// size for a finger; the small buttons are 32px.
+@include media-breakpoint-down(sm) {
+  .download-item > .btn,
+  .cite-copy.btn {
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+  }
+}
+
 .file-description {
   font-size: 0.9375rem;
 }
@@ -348,6 +542,196 @@ a.uri {
 .file-details {
   color: $imfm-muted;
   font-size: 0.875rem;
+}
+
+// Folds: text behind a line that opens on a click (a <details> element). The
+// line is green, like a link, because it can be clicked. Its triangle is
+// drawn here, not left to the browser, so that it looks the same everywhere
+// and can be placed: it points right when the fold is closed and down when
+// it is open.
+
+@mixin fold-marker($left) {
+  position: relative;
+  color: $imfm-primary;
+  cursor: pointer;
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: $left;
+    border-style: solid;
+    border-width: 0.3em 0 0.3em 0.42em;
+    border-color: transparent transparent transparent currentColor;
+    transform: translateY(-50%);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $imfm-primary;
+    outline-offset: 2px;
+  }
+}
+
+.release[open] > summary::before,
+.fold[open] > summary::before {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+// Version history: each earlier release is folded behind its heading, so the
+// section reads as a short list of releases. The current release's heading,
+// which opens nothing, stays in the text colour.
+
+.releases {
+  margin: 1.5rem 0;
+  border-top: 1px solid $imfm-rule;
+}
+
+.release {
+  // Quarto gives <details> a bottom margin, which would part the rows.
+  margin: 0;
+  border-bottom: 1px solid $imfm-rule;
+
+  summary {
+    @include fold-marker(0.125rem);
+    padding: 0.625rem 0 0.625rem 1.125rem;
+
+    &:hover .release-title {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  .release-title {
+    display: inline;
+    margin: 0;
+    color: inherit;
+    font-size: 1.25rem;
+  }
+
+  // The fold's own rule closes the file list.
+  .downloads {
+    margin-bottom: 0;
+
+    li:last-child {
+      border-bottom: 0;
+    }
+  }
+}
+
+.release-body > p:last-child {
+  margin-bottom: 0.75rem;
+}
+
+// The rest of a bulleted list (Conditionality's further publications). The
+// line reads as the list's next item: its triangle sits where the bullets
+// do, its words start where the items' text does (the list's 2rem indent),
+// and it follows the last item closely. The folded items then carry on at
+// the same indent.
+
+.fold {
+  margin: -0.5rem 0 1rem;
+
+  summary {
+    @include fold-marker(-1rem);
+    margin-left: 2rem;
+    padding: 0.125rem 0;
+    font-weight: 600;
+
+    &:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  > ul {
+    margin-top: 0.25rem;
+  }
+}
+
+// Other Data: two groups, datasets and replication packages, each a heading
+// with its entries below. Every entry opens with a green rule and has more
+// space above it than there is between the parts of an entry, so the eye
+// finds where one ends and the next begins; a new group has more space
+// still. The group's heading has no hairline of its own: the first entry's
+// rule follows it directly.
+// The space is the section's margin and the rule is the heading's border, so
+// a link to an entry still stops below the menu bar (see section:target).
+
+section.data-group {
+  margin-top: 5rem;
+
+  // The first follows the page's introduction, not another group.
+  &:first-of-type {
+    margin-top: 2.5rem;
+  }
+
+  > h2 {
+    margin-top: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+}
+
+section.data-entry {
+  margin-top: 4rem;
+
+  // The first follows its group's heading, not another entry.
+  &:first-of-type {
+    margin-top: 1.25rem;
+  }
+
+  > h3 {
+    margin-top: 0;
+    padding: 1.25rem 0 0;
+    border-top: 3px solid $imfm-primary;
+  }
+}
+
+// A note under the summary of a dataset that isn't released yet (Technical
+// Assistance), in the amber of the Forthcoming badge.
+
+.status-note {
+  margin: 1rem 0 1.5rem;
+  padding: 0.125rem 0 0.125rem 1rem;
+  border-left: 4px solid $imfm-amber;
+
+  strong {
+    color: $imfm-amber;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Home's latest releases: one line each, with the date in a column of its
+// own. On a phone the dataset moves below its date.
+
+.release-list {
+  ul {
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    padding: 0.125rem 0;
+  }
+
+  .release-date {
+    flex: 0 0 8.5rem;
+    color: $imfm-muted;
+  }
 }
 
 // Citation box
@@ -381,64 +765,87 @@ a.uri {
 
 // Footer
 
-// Licence and independence on the left, copyright and contact on the right,
-// across the full width (plan decision 76). Quarto's empty centre slot is
-// removed. Quarto gives the two sides equal shares; here the right side keeps
-// its natural width and the left side takes the rest, so each of its
-// sentences keeps to one line from 992px.
+// The sand band spans the page, and its text sits in the column of the
+// page's own text: the licence, then copyright, independence, and contact.
+// Pinned to the screen's edges, as Quarto lays a footer out, the text lined
+// up with nothing above it: on a 1920px screen it began 520px to the left of
+// the page's text. Extending Quarto's page grid gives the footer the same
+// columns as the content at every width and on pages with and without a
+// contents list; recheck the alignment after a Quarto upgrade.
 // The text is 0.875rem (about 15px), near the figure captions' size, instead
-// of Quarto's 0.825em (14px). The side padding is the menu bar's (1rem, plus
-// the 0.75rem of its container), so the text lines up with the wordmark and
-// the search button.
+// of Quarto's 0.825em (14px). Quarto's empty centre and right slots are
+// removed.
 
-footer.footer .nav-footer {
-  align-items: baseline;
-  border-top: 1px solid $imfm-rule;
-  padding: 1rem 1.75rem;
+.nav-footer {
+  @extend .page-columns;
 }
 
-.nav-footer .nav-footer-center {
+footer.footer .nav-footer {
+  border-top: 1px solid $imfm-rule;
+  padding: 1.25rem 0;
+}
+
+// On phones the page is one column with a 1.5em margin each side, and the
+// footer sets that itself. Sass merges Quarto's phone grid for every kind of
+// page into one selector when it extends it, which the wider grid of a page
+// with no contents list (Home, the 404 page) then outranks: its 500px
+// column made those two pages scroll sideways.
+@include media-breakpoint-down(md) {
+  body:not(.floating):not(.docked) footer.footer .nav-footer {
+    display: block;
+    padding: 1.25rem 1.5em;
+  }
+}
+
+.nav-footer .nav-footer-center,
+.nav-footer .nav-footer-right {
   display: none;
 }
 
-.nav-footer .nav-footer-left,
-.nav-footer .nav-footer-right {
+// The reuse statement, the copyright line, and the contact address, with a
+// centre dot between each and the same space either side of both dots. The
+// dot before the address is in the text (_quarto.yml); the one before the
+// copyright line is added here, and only where the three fit on one line:
+// from 1200px, where every page's column is at its full 799px. In a narrower
+// window the copyright line starts a second line instead.
+$footer-dot-space: 0.625em;
+
+.nav-footer .nav-footer-left {
+  grid-column: body-content-start / body-content-end;
+  margin: 0;
   font-size: 0.875rem;
   line-height: 1.5;
+  text-align: left;
 
   p {
-    margin-bottom: 0;
+    margin-bottom: 0.125rem;
   }
-}
 
-@include media-breakpoint-up(lg) {
-  .nav-footer .nav-footer-left {
-    flex: 1 1 0;
-    min-width: 0;
+  p:last-child {
     margin-bottom: 0;
   }
 
-  .nav-footer .nav-footer-right {
-    flex: 0 0 auto;
-    margin: 0 0 0 2rem;
-    text-align: right;
-  }
-}
-
-// Below 992px, where the menu also collapses, the two sides stack, both
-// aligned left.
-@include media-breakpoint-down(lg) {
-  .nav-footer .nav-footer-left,
-  .nav-footer .nav-footer-right {
-    flex: 1 1 100%;
-    text-align: left;
+  // inline-block, so a line may break before or after a dot, as it could at
+  // the spaces this spacing replaces.
+  .footer-sep,
+  p + p::before {
+    display: inline-block;
+    margin: 0 $footer-dot-space;
   }
 
-  .nav-footer .nav-footer-left {
-    margin-bottom: 0.75rem;
-  }
+  // A flex row, not inline paragraphs: the line break between the two
+  // paragraphs in the page would otherwise show as a space, 3px wide, on the
+  // left of the first dot only.
+  @include media-breakpoint-up(xl) {
+    display: flex;
+    flex-wrap: wrap;
 
-  .nav-footer .nav-footer-right {
-    margin-bottom: 0;
+    p {
+      margin-bottom: 0;
+    }
+
+    p + p::before {
+      content: "·";
+    }
   }
 }

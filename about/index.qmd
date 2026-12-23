@@ -1,6 +1,15 @@
 ---
 title: "About"
+# For search results and link previews: the page's first sentence.
+description: "IMF Monitor publishes research data on the International Monetary Fund: the conditions in its lending, its programs, its Executive Board, and its technical assistance."
+# No preview image: Quarto would otherwise take the page's first picture, a
+# team photo.
+image: false
 toc: true
+# The contents list in the right margin and, for phones, at the top of the
+# text (custom.scss shows one or the other). Set here, not for the whole
+# site: there it gives pages with no list an empty margin.
+toc-location: right-body
 toc-depth: 2
 ---
 

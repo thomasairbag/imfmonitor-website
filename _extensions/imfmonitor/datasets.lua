@@ -4,13 +4,15 @@
 --   {{< dataset-downloads >}}   download list for the current release,
 --                               codebooks first
 --   {{< dataset-history >}}     version history: each release with its note
---                               and files, newest first
+--                               and files, newest first, with earlier
+--                               releases folded behind their headings
 --   {{< dataset-value FIELD >}} one fact inline in running text, e.g.
 --                               counts.conditions
 --   {{< dataset-cite >}}        citation box with a copy button
 --   {{< dataset-card ID >}}     summary card linking to the dataset's page
 --   {{< dataset-entry ID >}}    coverage, status, files, and citation for a
 --                               short entry on another page (Other Data)
+--   {{< dataset-releases N >}}  the N latest releases across the datasets
 --
 -- glance, downloads, history, and cite use the ID given as their first
 -- argument, or else the page's `dataset` metadata. Empty fields show "To be
@@ -154,6 +156,13 @@ end
 local function glance(args, kwargs, meta)
   local d = page_dataset(args, meta)
   if d == nil then return pandoc.Blocks({}) end
+  -- A dataset page's `description`, its line in search results and link
+  -- previews, repeats the tagline. Front matter can't read the data file, so
+  -- warn if the two drift apart.
+  if meta.description ~= nil and not is_empty(d.tagline) and stringify(meta.description) ~= stringify(d.tagline) then
+    quarto.log.warning("imfmonitor: the page's description differs from the tagline of " .. stringify(d.id) ..
+      " in data/datasets.yml")
+  end
   local items = {}
   for _, field in ipairs(GLANCE_FIELDS) do
     table.insert(items, {
@@ -282,11 +291,20 @@ local function check_archive_name(d, f, version)
   end
 end
 
+local function escape_html(text)
+  return (text:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
+end
+
 -- Version history: one entry per release, newest first, from the dataset's
 -- `history` list. Each has a heading (release date, and the old version number
 -- if it had one), a note on what changed, and its files: a pointer to Downloads
 -- for the current release, the archive files for an earlier one. Archive files
 -- of a release with no history entry still appear, under a heading of their own.
+--
+-- The current release is shown in full. Each earlier release is folded behind
+-- its heading in a <details> element, which opens on a click, so the section
+-- reads as a short list of releases (Thomas, 23 December 2026). The folded
+-- text stays in the page, where searches still find it.
 local function history(args, kwargs, meta)
   local d = page_dataset(args, meta)
   if d == nil then return pandoc.Blocks({}) end
@@ -306,31 +324,42 @@ local function history(args, kwargs, meta)
   end
 
   local blocks = pandoc.Blocks({})
+  local earlier = pandoc.Blocks({})
   local shown = {}
-  local function heading(v, former)
-    local text = pandoc.Inlines({ pandoc.Str(v) })
-    if former ~= "" then text:extend({ pandoc.Space(), pandoc.Str("(" .. former .. ")") }) end
-    blocks:insert(pandoc.Header(3, text, classes("unnumbered", "unlisted")))
+
+  -- The heading is raw HTML inside <summary>: a Pandoc header there would be
+  -- wrapped in a <section> that the <summary> tag cuts in two. no-anchor, as
+  -- on the cards: Quarto's anchor link would sit inside the <summary> as a
+  -- second thing to click.
+  local function folded(title, body)
+    earlier:insert(pandoc.RawBlock("html",
+      '<details class="release">\n<summary><h3 class="release-title no-anchor">' .. escape_html(title) .. "</h3></summary>"))
+    earlier:insert(pandoc.Div(body, classes("release-body")))
+    earlier:insert(pandoc.RawBlock("html", "</details>"))
   end
 
   for _, entry in ipairs(d.history or {}) do
     local v = is_empty(entry.version) and TBC or stringify(entry.version)
     if release_month(v) == nil then warn_not_release_date(d, "history", v) end
-    heading(v, is_empty(entry.former) and "" or stringify(entry.former))
-    if not is_empty(entry.note) then blocks:insert(pandoc.Para(inlines(entry.note))) end
+    local title = v
+    if not is_empty(entry.former) then title = v .. " (" .. stringify(entry.former) .. ")" end
+    local body = pandoc.Blocks({})
+    if not is_empty(entry.note) then body:insert(pandoc.Para(inlines(entry.note))) end
+    if groups[v] ~= nil then body:insert(file_list(groups[v], false)) end
     if v == current then
+      blocks:insert(pandoc.Header(3, { pandoc.Str(title) }, classes("unnumbered", "unlisted", "no-anchor")))
+      blocks:extend(body)
       blocks:extend(pandoc.read("Current release: its files are under [Downloads](#downloads).", "markdown").blocks)
+    else
+      folded(title, body)
     end
-    if groups[v] ~= nil then blocks:insert(file_list(groups[v], false)) end
     shown[v] = true
   end
 
   for _, v in ipairs(versions) do
-    if not shown[v] then
-      heading(v, "")
-      blocks:insert(file_list(groups[v], false))
-    end
+    if not shown[v] then folded(v, pandoc.Blocks({ file_list(groups[v], false) })) end
   end
+  if #earlier > 0 then blocks:insert(pandoc.Div(earlier, classes("releases"))) end
   if #blocks == 0 and is_forthcoming(d) then blocks:insert(not_released()) end
   return blocks
 end
@@ -380,6 +409,18 @@ local function cite(args, kwargs, meta)
   }, classes("cite-box"))
 end
 
+-- A card's last line. For an available dataset it is the version, its
+-- release date, which tells a visitor more than "Available" on every card
+-- would (Thomas, 23 December 2026). Otherwise it is the status badge, such
+-- as "Forthcoming".
+local function card_version_or_status(d)
+  local available = not is_empty(d.status) and stringify(d.status) == "available"
+  if not available or is_empty(d.version) then return pandoc.Para({ status_badge(d) }) end
+  local line = { pandoc.Span({ pandoc.Str("Version:") }, classes("card-label")), pandoc.Space() }
+  for _, inline in ipairs(inlines(d.version)) do table.insert(line, inline) end
+  return pandoc.Para(line)
+end
+
 local function card(args, kwargs, meta)
   local d = page_dataset(args, meta)
   if d == nil then return pandoc.Blocks({}) end
@@ -392,8 +433,39 @@ local function card(args, kwargs, meta)
     pandoc.Header(3, { title }, classes("unnumbered", "unlisted", "no-anchor")),
     pandoc.Para(value_or_tbc(d.tagline)),
     pandoc.Para(coverage),
-    pandoc.Para({ status_badge(d) }),
+    card_version_or_status(d),
   }, classes("dataset-card"))
+end
+
+-- The latest releases across the datasets, newest first: the release date,
+-- the dataset (linked to its version history, or to its entry on another
+-- page), and whether this was its first release. {{< dataset-releases 3 >}}
+-- lists three. Each dataset counts once, by its current version; one with no
+-- version, such as a forthcoming dataset, is left out. Datasets released in
+-- the same month keep the order they have in the data file.
+local function releases(args, kwargs, meta)
+  local limit = tonumber(stringify(args[1] or "")) or 3
+  local rows = {}
+  for index, d in ipairs(all_datasets()) do
+    local month = not is_empty(d.version) and release_month(stringify(d.version)) or nil
+    if month ~= nil then table.insert(rows, { month = month, index = index, d = d }) end
+  end
+  table.sort(rows, function(a, b)
+    if a.month ~= b.month then return a.month > b.month end
+    return a.index < b.index
+  end)
+  local items = {}
+  for i = 1, math.min(limit, #rows) do
+    local d = rows[i].d
+    local href = page_href(d)
+    if is_empty(d.page) then href = href .. "#version-history" end
+    local first = d.history == nil or #d.history <= 1
+    table.insert(items, { pandoc.Plain({
+      pandoc.Span({ pandoc.Str(stringify(d.version)) }, classes("release-date")),
+      pandoc.Span({ pandoc.Link(inlines(d.name), href), pandoc.Str(first and ": first release" or ": new release") }),
+    }) })
+  end
+  return pandoc.Div({ pandoc.BulletList(items) }, classes("release-list"))
 end
 
 -- A short entry on another page: the page gives its heading (anchored by
@@ -429,4 +501,5 @@ return {
   ["dataset-cite"] = cite,
   ["dataset-card"] = card,
   ["dataset-entry"] = entry,
+  ["dataset-releases"] = releases,
 }

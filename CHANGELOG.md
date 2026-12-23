@@ -2,6 +2,18 @@
 
 One entry per site or data release, newest first. Changes waiting to be published go under "Unreleased", which gets its date when they are pushed.
 
+## 23 December 2026: a new Home, a one-line footer, and easier navigation
+
+Design and navigation changes across the site. No data file changes.
+
+- Home: the tagline is the page's heading, on a sand band with the introduction below it. Each dataset card shows its version in place of "Available", and a new "Latest releases" list gives the three newest releases.
+- Footer: one line, in the column of the page's text: "Data may be reused if cited (CC BY 4.0) · © 2026 IMF Monitor, an independent academic project · " and the contact address. The reuse statement and the independence note are shorter; the licence, CC BY 4.0, is unchanged.
+- Dataset pages: in Version history, earlier releases fold behind their headings and open on a click. Conditionality lists three publications first, with the rest behind "More publications", and its coverage line reads "1980–2019; 134 countries", the countries with conditions (the main dataset still covers 220 countries and territories). Technical Assistance has one note that the dataset is forthcoming, in place of empty Downloads and Version history sections.
+- Other Data: the entries sit under two headings, "Datasets" and "Replication packages", and each opens with a green rule.
+- Phones: a page's contents list shows at the top of its text, a "Back to top" link appears on long pages, and the Download and Copy citation buttons are larger.
+- Search results and link previews: every page except the 404 page has a description, and pages carry Open Graph and Twitter card tags. A dataset page's preview shows its first figure.
+- Fixes: on a page shorter than the window, the footer sits at the window's bottom edge; dataset cards fit the narrowest phones.
+
 ## 22 December 2026: licence of two Dataverse records
 
 - Harvard Dataverse: the Programs (doi:10.7910/DVN/V4V1BA) and Liquidity (doi:10.7910/DVN/WXR8GS) records now carry CC BY 4.0 in place of CC0 1.0, matching the site's reuse sentence. Dataverse numbers them 2.1 and 1.1; their files and the datasets' versions are unchanged. A typo in the Programs record's notes is corrected.
