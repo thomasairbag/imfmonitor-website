@@ -107,9 +107,11 @@ format:
     template-partials:
       - _includes/metadata.html
     include-in-header:
-      # Stops phones turning text such as "1995–2015; 142" into phone-number,
-      # date, or address links (seen on an iPhone, 26 October 2026; plan
-      # decision 64). The site's own links are unaffected.
+      # Asks phones not to turn text such as "1995–2015; 142" into
+      # phone-number, date, or address links (seen on an iPhone, 26 October
+      # 2026; plan decision 64). iPhones still did on 23 December 2026, so
+      # custom.scss also shows any such link as plain text. The site's own
+      # links are unaffected.
       - text: |
           <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
     include-before-body:

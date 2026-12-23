@@ -2,6 +2,10 @@
 
 One entry per site or data release, newest first. Changes waiting to be published go under "Unreleased", which gets its date when they are pushed.
 
+## 23 December 2026: fixes for phones
+
+- Phones: Home's "Latest releases" keeps its dates and datasets in two columns; the footer is three lines (the reuse statement, the copyright line, and the address), with no stray dot; and a coverage line that an iPhone turns into a telephone link, such as "1964–1989; 161", shows as plain text.
+
 ## 23 December 2026: a new Home, a one-line footer, and easier navigation
 
 Design and navigation changes across the site. No data file changes.

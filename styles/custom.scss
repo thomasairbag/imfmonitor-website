@@ -299,6 +299,19 @@ nav#TOC-body {
   font-style: italic;
 }
 
+// iPhones turn runs of digits into links: "1964–1989; 161" on a dataset card
+// became a telephone link, even with the format-detection tag in
+// _quarto.yml (seen 23 December 2026). The site has no telephone links of
+// its own, so any that appear are the phone's: they are shown as the text
+// they were and can't be tapped, which on a card lets the tap reach the
+// card's own link.
+a[href^="tel:"],
+a[x-apple-data-detectors] {
+  color: inherit !important;
+  text-decoration: none !important;
+  pointer-events: none;
+}
+
 // Bare URLs, such as DOIs in publication lists, have no spaces to wrap at;
 // let them break rather than widen the page on phones.
 a.uri {
@@ -711,8 +724,12 @@ section.data-entry {
   }
 }
 
-// Home's latest releases: one line each, with the date in a column of its
-// own. On a phone the dataset moves below its date.
+// Home's latest releases: two columns at every width, the date and the
+// dataset. A grid, so an entry too long for its line wraps inside its own
+// column and the dates stay in line; as a wrapping row, one entry of three
+// dropped below its date on a phone. The phone's date column, 7rem, holds
+// the longest month ("September 2026" is 116px), and leaves a 375px phone
+// room for "Conditionality: new release" on one line.
 
 .release-list {
   ul {
@@ -722,14 +739,18 @@ section.data-entry {
   }
 
   li {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 1.5rem;
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    column-gap: 1.5rem;
     padding: 0.125rem 0;
+
+    @include media-breakpoint-down(sm) {
+      grid-template-columns: 7rem 1fr;
+      column-gap: 0.625rem;
+    }
   }
 
   .release-date {
-    flex: 0 0 8.5rem;
     color: $imfm-muted;
   }
 }
@@ -831,6 +852,22 @@ $footer-dot-space: 0.625em;
   p + p::before {
     display: inline-block;
     margin: 0 $footer-dot-space;
+  }
+
+  // On a phone the copyright line and the address don't fit on one line,
+  // and the break left the dot at the start of the third: there the address
+  // has a line of its own and the dot is dropped. fit-content keeps the
+  // link to the width of its text.
+  @include media-breakpoint-down(sm) {
+    .footer-sep {
+      display: none;
+    }
+
+    a[href^="mailto:"] {
+      display: block;
+      width: fit-content;
+      margin-top: 0.125rem;
+    }
   }
 
   // A flex row, not inline paragraphs: the line break between the two
